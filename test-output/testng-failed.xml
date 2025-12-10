@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tutorialsninjasregister.TC_RF_004">
+      <class name="tutorialsninjasregister.TC_RF_009">
         <methods>
-          <include name="verifyerrormessage"/>
+          <include name="verifyregisteraccountwithalreadyusedemail"/>
         </methods>
-      </class> <!-- tutorialsninjasregister.TC_RF_004 -->
+      </class> <!-- tutorialsninjasregister.TC_RF_009 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
